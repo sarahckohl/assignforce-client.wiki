@@ -1,5 +1,6 @@
-Overview TODO
+The Assignforce API is broken into 12 separate services.
 
+# Management Services
 ## Gateway Service
 Zuul
 
@@ -12,10 +13,5 @@ Spring Config
 ## Messaging Queue
 Rabbit MQ
 
-## Batch Service
-## Curriculum Service
-## Location Service
-## Trainer Service
-## User Service
-## Availability Service
-## Skill Service
+# Data Services
+There are services for each object being tracked: Batches, Curriculum Service, Location, Trainer, User, Availability, Skill. Each of these contains basic CRUD functionality.
