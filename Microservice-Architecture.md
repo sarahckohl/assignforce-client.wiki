@@ -14,4 +14,4 @@ Spring Config
 Rabbit MQ
 
 # Data Services
-There are services for each object being tracked: Batches, Curriculum Service, Location, Trainer, User, Availability, Skill. Each of these contains basic CRUD functionality.
+There are services for each object being tracked: **Batches**, **Curriculum**, **Location**, **Trainer**, **User**, **Availability**, **Skill**. Each of these contains basic CRUD functionality.
