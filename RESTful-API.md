@@ -1,5 +1,3 @@
-# JSON RESTful API
-
 ## Addresses
 ```
 Id: Number
