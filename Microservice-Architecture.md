@@ -1,17 +1,17 @@
-The Assignforce API is broken into 12 separate services.
+# Microservice Architecture
+The microservices within our application are split up into twelve parts. We have utilized Zuul, Eureka, Spring Cloud Config, and RabbitMQ to help create a versatile microservice architecture. The other services we have implemented provides basic CRUD functionality to our Assignforce client.
 
-# Management Services
 ## Gateway Service
-Zuul
+For our gateway service, we are leveraging Netflix's open source Zuul. Utilizing routes, we have created a filter for each incoming request to be mapped to its respective data service.
 
 ## Discovery Service
-Eureka
+Our registry of service utilizes Eureka to manage load balancing among our services.
 
 ## Config Service
-Spring Config
+The configuration of each microservice is done through a separate service. For this, we are extending a Spring Cloud Config project to provide this configuration.
 
 ## Messaging Queue
-Rabbit MQ
+We are leveraging Rabbit MQ for a message broker. To allow for greater extendibility of Assignforce, and to allow for the accommodation of large throughput of requests, we have implemented a message broker.
 
-# Data Services
+## Data Services
 There are services for each object being tracked: **Batches**, **Curriculum**, **Location**, **Trainer**, **User**, **Availability**, **Skill**. Each of these contains basic CRUD functionality.
