@@ -1,3 +1,5 @@
+![](https://github.com/sarahckohl/assignforce-client/raw/staging/src/assets/revature_logo_250.png)
+# Assignforce Client
 The Assignforce web client is written in Angular and manages its modules into sub folders.
 
 ## environments
