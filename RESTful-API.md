@@ -1,3 +1,6 @@
+# REST
+REST is a style of architecture that focuses client server independence. For this we have defined the format of the data being exchanged.
+
 ## Addresses
 ```
 Id: Number
