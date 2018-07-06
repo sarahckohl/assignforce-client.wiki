@@ -18,7 +18,8 @@ Curricula holds three different tables: Core Curricula, Focuses, and Skills. Eac
 Reports
 This tab contains three different tables to display table and graphs. While the data and info displayed is different in each table, the format is the same. Each table displays the table with the amount of graduates from each curricula for each month. A graph visual representation of the table is displayed below that.
 
-
+Settings
+Displays a list of settings for users to set.  A Save and Reset button below the list to submit/default settings.
 
 
 
