@@ -14,4 +14,4 @@ The configuration of each microservice is done through a separate service. For t
 We are leveraging Rabbit MQ for a message broker. To allow for greater extendibility of Assignforce, and to allow for the accommodation of large throughput of requests, we have implemented a message broker.
 
 ## Data Services
-There are services for each object being tracked: **Batches**, **Curriculum**, **Location**, **Trainer**, **User**, **Availability**, **Skill**. Each of these contains basic CRUD functionality.
+There are services for each object being tracked: **Batches**, **Curriculum**, **Location**, **Trainer**, **User**, **Availability**, **Skill**. Each of these contains basic CRUD functionality. The format of the respective objects is defined in the [[RESTful API]].
