@@ -1,6 +1,5 @@
 ![Revature](https://github.com/pjw6193/caliber/blob/master/images/rev-brand.png) 
-
-## Authentication and Authorization
+# Security Within Assignforce
 Assignforce achieves both authentication and authorization by utilizing Auth0 with Java Web Tokens (JWTs). This simplifies the security portion of the workflow in the back-end by delegating these tasks, along with user management, to a third-party service. 
 
 ## Authentication Flow
