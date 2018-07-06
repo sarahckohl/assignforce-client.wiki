@@ -8,7 +8,7 @@ For our gateway service, we are leveraging Netflix's open source Zuul. Utilizing
 ## Discovery Service
 Our registry of service utilizes Eureka to manage load balancing among our services.
 
-## Config Service
+## Configuration Service
 The configuration of each microservice is done through a separate service. For this, we are extending a Spring Cloud Config project to provide this configuration.
 
 ## Messaging Queue
