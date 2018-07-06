@@ -1,3 +1,5 @@
+![](https://github.com/sarahckohl/assignforce-client/raw/staging/src/assets/revature_logo_250.png)
+# Assignforce Architecture
 An outline of the architecture of Assignforce and its web services in order facilitate the on boarding of new developers. The Assignforce can be broken up into three parts: the web client, the microservice API, and the data exchange format.
 
 ## [[Assignforce Client]]
