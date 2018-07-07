@@ -9,7 +9,7 @@ The typescript files in the environments folder only export a single object each
 The assets folder contains images and icons required for the normal operations of the web client. This includes Revature branding as well as interface icons.
 
 ## components
-A component in Angular is a bundle of Html, CSS, and TypeScript that represents an element on the web page. Each component is kept in the components folder. And then the components are separated into their own folders, which contain sub components if any.
+A component in Angular is a bundle of HTML, CSS, and TypeScript that represents an element on the web page. Each component is kept in the components folder. The components are separated into their own folders, which contain sub components if any exist.
 
 ## interceptors
 There is currently only a single interceptor. This interceptor adds an authentication token to all outgoing HTTP requests for use within the [[Security Architecture]] of Assignforce.
