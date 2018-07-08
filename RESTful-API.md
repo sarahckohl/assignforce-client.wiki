@@ -1,6 +1,6 @@
 ![](https://github.com/sarahckohl/assignforce-client/raw/staging/src/assets/revature_logo_250.png)
 # Assignforce RESTful API
-REST is a style of architecture that focuses client server independence. For this we have defined the format of the data being exchanged.
+REST is a style of architecture that focuses on being client server independent. So the format of the data being exchanged is detailed here.
 
 ## Addresses
 ```
