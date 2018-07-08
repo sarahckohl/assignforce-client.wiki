@@ -1,6 +1,6 @@
 ![](https://github.com/sarahckohl/assignforce-client/raw/staging/src/assets/revature_logo_250.png)
 # Assignforce Microservice Architecture
-The microservices within our application are split up into twelve parts. We have utilized Zuul, Eureka, Spring Cloud Config, and RabbitMQ to help create a versatile microservice architecture. The other services we have implemented provides basic CRUD functionality to our Assignforce client.
+The Assignforce API leverages Zuul, Eureka, Spring Cloud Config, and RabbitMQ to help create a versatile microservice architecture. The other services within it's architecture provides basic CRUD functionality to the objects being used by the Assignforce client.
 
 ## Gateway Service
 For our gateway service, we are leveraging Netflix's open source Zuul. Utilizing routes, we have created a filter for each incoming request to be mapped to its respective data service.
