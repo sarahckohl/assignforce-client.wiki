@@ -1,6 +1,6 @@
 ![](https://github.com/sarahckohl/assignforce-client/raw/staging/src/assets/revature_logo_250.png)
 # Assignforce Client
-The Assignforce web client is written in Angular and manages its modules into sub folders.
+The Assignforce web client is written in Angular and factors its code into many sub folders.
 
 ## environments
 The typescript files in the environments folder only export a single object each. This object contains all of the environment variables required to run the program for each build. There are 4 different environments: local server, production, production in memory database, and default.
