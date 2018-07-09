@@ -1,0 +1,1 @@
+This tab contains three different tables to display table and graphs. While the data and info displayed is different in each table, the format is the same. Each table displays the table with the amount of graduates from each curricula for each month. A graph visual representation of the table is displayed below that.
