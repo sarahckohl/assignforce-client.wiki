@@ -1,0 +1,1 @@
+Displays a list of settings for users to set.  A Save and Reset button below the list to submit/default settings.
