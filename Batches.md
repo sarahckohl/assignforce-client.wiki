@@ -6,6 +6,7 @@ Several authorization restrictions need to be implemented on this page:
 * Only VP should be able to perform edits to a current batch.
 * Only VP should be able to modify the start and end dates of an existing batch. The feature for modifying the start and end 
   dates is currently broken.
+* Trainers should not be able to view the list of batches.
 
 Current implementation of the page is slow in performance as can be seen from clicking the Core Curriculum drop down list.
 
