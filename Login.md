@@ -1,0 +1,1 @@
+The Login page authenticates two user roles: Trainer and VP (Ravi). 
