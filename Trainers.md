@@ -9,5 +9,6 @@ The following development tasks need to be performed on the Trainers page:
   to the VP user role. At present functionality, trainers can deactivate other trainers.
 * LinkedIn integration is desirable, but not required.
 * Only Read access is allowed to the trainers for this page. Ravi should be able to perform all four CRUD operations.
+* Trainers should not be able to add/edit/remove skills.
 
 
